@@ -1033,3 +1033,31 @@ footer,
         grid-template-columns: 1fr;
     }
 }
+
+/* FIX WHY WORK WITH ME ON PHONES */
+@media screen and (max-width: 768px) {
+    .why-me-section {
+        display: block !important;
+        visibility: visible !important;
+        opacity: 1 !important;
+        width: 100%;
+        padding: 50px 6%;
+    }
+
+    .why-me-container {
+        display: grid !important;
+        grid-template-columns: 1fr !important;
+        gap: 18px;
+        width: 100%;
+        margin: 30px auto 0;
+    }
+
+    .why-me-card {
+        display: block !important;
+        visibility: visible !important;
+        opacity: 1 !important;
+        width: 100%;
+        min-height: 120px;
+        padding: 25px 20px;
+    }
+}
