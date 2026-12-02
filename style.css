@@ -971,3 +971,65 @@ footer,
         padding: 25px 20px;
     }
 }
+
+/* WHY WORK WITH ME SECTION */
+.why-me-section {
+    padding: 80px 8%;
+    background: #080d19;
+    text-align: center;
+}
+
+.why-me-section h2 {
+    color: #ffffff;
+    margin-bottom: 15px;
+}
+
+.why-me-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+    max-width: 1150px;
+    margin: 40px auto 0;
+}
+
+.why-me-card {
+    background: #111827;
+    border: 1px solid #30384b;
+    border-radius: 12px;
+    padding: 28px 22px;
+    transition: 0.3s ease;
+}
+
+.why-me-card:hover {
+    transform: translateY(-6px);
+    border-color: #a855f7;
+}
+
+.why-me-card h3 {
+    color: #c084fc;
+    margin-bottom: 14px;
+    font-size: 18px;
+}
+
+.why-me-card p {
+    color: #cbd5e1;
+    line-height: 1.7;
+    font-size: 14px;
+}
+
+/* MOBILE RESPONSIVENESS */
+@media (max-width: 768px) {
+    .why-me-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 480px) {
+    .why-me-section {
+        padding: 55px 6%;
+    }
+
+    .why-me-container {
+        grid-template-columns: 1fr;
+    }
+}
